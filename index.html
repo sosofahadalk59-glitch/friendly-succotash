@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Address</title> <!-- تم تعديل اسم الموقع هنا -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f0e6; /* خلفية فاتحة دافئة */
+            color: #3E2A47; /* نص داكن */
+            margin: 0;
+            padding: 0;
+            direction: rtl; /* محاذاة النصوص من اليمين لليسار */
+        }
+
+        header {
+            background-color: #4B2C20; /* بني غامق */
+            padding: 20px;
+            text-align: center;
+            color: white;
+            border-bottom: 5px solid #C09E8E; /* لمسة ذهبية */
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        table, th, td {
+            border: 1px solid #4B2C20; /* بني غامق للحدود */
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: center;
+            font-size: 18px;
+        }
+
+        th {
+            background-color: #C09E8E; /* بني فاتح */
+            color: #3E2A47;
+        }
+
+        td {
+            background-color: #FFF6E6; /* لون فاتح للخلايا */
+        }
+
+        ol {
+            padding-left: 20px;
+        }
+
+        footer {
+            background-color: #4B2C20; /* بني غامق */
+            color: white;
+            padding: 15px;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .video-link {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .video-link a {
+            color: white;
+            background-color: #C09E8E; /* بني فاتح */
+            text-decoration: none;
+            font-size: 18px;
+            border: 1px solid #C09E8E;
+            padding: 10px 20px;
+            border-radius: 5px;
+        }
+
+        .video-link a:hover {
+            background-color: #4B2C20; /* بني غامق */
+            color: #C09E8E;
+        }
+
+        /* تعديل النص المتحرك */
+        .marquee {
+            color: white; /* النص المتحرك باللون الأبيض */
+            font-size: 30px; /* زيادة حجم الخط ليكون أكبر */
+            white-space: nowrap; /* منع التفاف النص داخل العنصر */
+            padding: 20px 0; /* إضافة المسافة حول النص */
+            background-color: #4B2C20; /* الخلفية باللون البني الغامق */
+            width: 100%; /* عرض كامل */
+            position: relative;
+            overflow: hidden; /* إخفاء النص المتجاوز */
+            height: 60px; /* زيادة الارتفاع */
+            line-height: 60px; /* محاذاة النص عموديًا */
+        }
+
+        /* تعريف حركة النص المتحرك */
+        .marquee span {
+            position: absolute;
+            animation: marquee-animation 15s linear infinite;
+        }
+
+        /* تحديد حركة النص عبر الشاشة */
+        @keyframes marquee-animation {
+            0% {
+                left: 100%;
+            }
+            100% {
+                left: -100%;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>كوفي عنوان القهوة</h1>
+        <p>مرحبا بكم في موقعنا</p>
+    </header>
+
+    <div class="container">
+        <!-- النص المتحرك باستخدام CSS -->
+        <div class="marquee">
+            <span>عملاء كوفي عنوان القهوة <big>أهلًا وسهلاً</big></span>
+        </div>
+
+        <!-- رابط الفيديو -->
+        <div class="video-link">
+            <p><a href="https://youtu.be/HCfx4Teq678?si=CZloNnKKABmntJPY" target="_blank">مشاهدة الفيديو</a></p>
+        </div>
+
+        <!-- جدول العناوين -->
+        <table>
+            <caption><strong>جدول العناوين</strong></caption>
+            <tr>
+                <th>المدينة</th>
+                <th>العنوان</th>
+            </tr>
+            <tr>
+                <td>الرياض</td>
+                <td>طريق العروبة</td>
+            </tr>
+            <tr>
+                <td>جدة</td>
+                <td>حي المنار</td>
+            </tr>
+            <tr>
+                <td>الدمام</td>
+                <td>حي المحار</td>
+            </tr>
+        </table>
+
+        <!-- قائمة المدن -->
+        <p>بعض مدن المملكة:</p>
+        <ol>
+            <li>الرياض</li>
+            <li>الدمام</li>
+            <li>جدة</li>
+        </ol>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 جميع الحقوق محفوظة</p>
+    </footer>
+
+</body>
+</html>
+</body>
+</html>
